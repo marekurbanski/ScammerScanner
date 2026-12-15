@@ -1,0 +1,6 @@
+# Local data: whois cache, connection lists and captured traffic
+.cache/
+captures/
+*.pcap
+__pycache__/
+.DS_Store
